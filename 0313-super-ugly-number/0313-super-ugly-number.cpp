@@ -2,7 +2,7 @@ class Solution {
 public:
     int nthSuperUglyNumber(int n, vector<int>& primes) {
         int m = primes.size();
-        vector<int> pointers(m, 0);
+        vector<long long> pointers(m, 0);
         vector<int> dp(n);
         dp[0] = 1;
         for(int i = 1 ; i < n ; ++i){
