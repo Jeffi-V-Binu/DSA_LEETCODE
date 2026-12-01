@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-distinct-subsequences-ii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0940-distinct-subsequences-ii) |
 | [1411-number-of-ways-to-paint-n-3-grid](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/1411-number-of-ways-to-paint-n-3-grid) |
 | [1478-allocate-mailboxes](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/1478-allocate-mailboxes) |
+| [4050-minimum-days-to-score-exactly-n-points](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/4050-minimum-days-to-score-exactly-n-points) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-count-commas-in-range-ii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/3876-construct-uniform-parity-array-ii) |
+| [4050-minimum-days-to-score-exactly-n-points](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/4050-minimum-days-to-score-exactly-n-points) |
 ## Simulation
 |  |
 | ------- |
