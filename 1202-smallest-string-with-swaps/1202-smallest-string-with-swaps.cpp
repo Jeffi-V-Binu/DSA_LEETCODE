@@ -15,9 +15,12 @@ public:
         if(pa != pb){
             if(sz[i] >= sz[j]){
                 gp[pb] = pa;
+                sz[pa] = (sz[pa] + sz[pb]);
             }
-            else gp[pa] = pb;
-            sz[i] = sz[j] = (sz[i] + sz[j]);
+            else{
+                gp[pa] = pb;
+                sz[pb] = (sz[pa] + sz[pb]);
+            }
         }
     }
     string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
