@@ -13,7 +13,7 @@ public:
         int pa = gpno(i);
         int pb = gpno(j);
         if(pa != pb){
-            if(sz[i] >= sz[j]){
+            if(sz[pa] >= sz[pb]){
                 gp[pb] = pa;
                 sz[pa] = (sz[pa] + sz[pb]);
             }
