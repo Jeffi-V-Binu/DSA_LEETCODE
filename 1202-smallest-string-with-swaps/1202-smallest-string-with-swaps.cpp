@@ -25,6 +25,8 @@ public:
     }
     string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
         int n = s.size();
+        int m = pairs.size();
+        if(n == 1 || m == 0) return s;
         string res = s;
         gp.assign(n , 0);
         sz.assign(n , 1);
