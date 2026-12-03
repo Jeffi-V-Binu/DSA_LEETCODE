@@ -1,48 +1,55 @@
 class Solution {
 public:
+    vector<int> gp , sz;
+    int gpno(int i){
+        while(i  !=  gp[i]){
+            int temp = i;
+            i = gp[i];
+            gp[temp] = gp[gp[temp]];
+            }
+        return i;
+    }
+    void unite(int i , int j){
+        int pa = gpno(i);
+        int pb = gpno(j);
+        if(pa != pb){
+            if(sz[i] >= sz[j]){
+                gp[pb] = pa;
+            }
+            else gp[pa] = pb;
+            sz[i] = sz[j] = (sz[i] + sz[j]);
+        }
+    }
     string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
         int n = s.size();
-        int m = pairs.size();
-        if(m == 0 || n == 1) return s;
-        vector<vector<int>> listvals(n);
-        vector<bool> visited(n , false);
-        for(auto& v1 : pairs){
-            listvals[v1[0]].push_back(v1[1]);
-            listvals[v1[1]].push_back(v1[0]);
-        }
-        for(int i = 0 ; i < n ; ++i){
-            if(listvals[i].empty()) visited[i] = true;
-        }
-        int unvisitedind = 0;
-        while(unvisitedind < n && visited[unvisitedind]) unvisitedind++;
-        vector<int>st;
         string res = s;
-        string temp = "";
-        while(unvisitedind < n){
-            temp = "";
-            vector<int> comp;
-            st.push_back(unvisitedind);
-            visited[unvisitedind] = true;
-            while(!st.empty()){
-                int ab = st.back();
-                st.pop_back();
-                comp.push_back(ab);
-                temp += s[ab];
-                for(int i = 0 ; i < listvals[ab].size() ;++i){
-                    int val = listvals[ab][i];
-                    if(!visited[val]){
-                        st.push_back(val);
-                        visited[val] = true;
-                    }
+        gp.assign(n , 0);
+        sz.assign(n , 1);
+        for(int i = 0 ; i < n ; ++i){
+            gp[i] = i;
+        }
+        for(auto& i : pairs){
+            unite(i[0] , i[1]);
+        }
+        vector<vector<int>> groupss(n);
+        for(int i = 0 ; i < n ; ++i){
+            groupss[gpno(i)].push_back(i);
+        }
+        vector<int> alpc (26 , 0);
+        for(int i = 0 ; i < n ; ++i){
+            if(!groupss[i].empty()){
+                for(int k : groupss[i]){
+                    int temp = s[k] - 'a';
+                    alpc[temp]++;
+                }
+                int pos = 0;
+                for(int k : groupss[i]){
+                    while(pos < 26 && alpc[pos] == 0) ++pos;
+                    char tempch = 'a' + pos;
+                    alpc[pos]--;
+                    res[k] = tempch;
                 }
             }
-            sort(comp.begin() , comp.end());
-            sort(temp.begin() , temp.end());
-            int endind = comp.size();
-            for(int i = 0 ; i < endind ; ++i){
-                res[comp[i]] = temp[i];
-            }
-            while(unvisitedind < n && visited[unvisitedind]) unvisitedind++;
         }
         return res;
     }
