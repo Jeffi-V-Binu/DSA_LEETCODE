@@ -1,21 +1,25 @@
 class Solution {
 public:
     string resultingString(string s) {
-        vector<int> st;
         int n = s.size();
-        if(n == 1) return s;
+        if(n == 1) return s; 
+        int curr = -1;
         for(int i = 0 ; i < n ; ++i){
-            if(!st.empty()){
-                int ch = st.back();
-                ch = abs(ch - (s[i] - 'a'));
-                if(ch == 1 || ch == 25) st.pop_back();
-                else st.push_back(s[i] - 'a');
+            if(curr != -1){
+                int chval1 = s[curr] - 'a';
+                chval1 = abs(chval1 - (s[i] - 'a'));
+                if(chval1 == 1 || chval1 == 25) curr--;
+                else {
+                    curr++;
+                    s[curr] = s[i];
+                }
             }
-            else st.push_back(s[i] - 'a');
-        } 
-        n = st.size();
-        string res = "";
-        for(int i = 0 ;i < n ; ++i) res += ('a' + st[i]);
-        return res;
+            else{
+                curr++;
+                s[curr] = s[i];
+            }
+        }
+        if(curr == -1) return "";
+        else return s.substr(0 , curr+1);
     }
 };
