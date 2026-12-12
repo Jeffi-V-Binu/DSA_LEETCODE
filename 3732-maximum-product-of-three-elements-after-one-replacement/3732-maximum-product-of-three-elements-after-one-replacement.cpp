@@ -13,7 +13,6 @@ public:
                 if(temp > b) b = temp;
             }
         }
-        long long res1 = (long long)a * b * 100000;
-        return res1;
+        return (long long)a * b * 100000;
     }
 };
