@@ -1,11 +1,10 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
-        int n = nums.size();
         int a = 0;
         int b = 0;
-        for(int i = 0 ; i < n ; ++i){
-            int temp = abs(nums[i]);
+        for(int i : nums){
+            int temp = abs(i);
             if(temp >= a){
                 b = a;
                 a = temp;
@@ -14,7 +13,7 @@ public:
                 if(temp > b) b = temp;
             }
         }
-        long long res1 = 1LL * a * b * 100000;
+        long long res1 = (long long)a * b * 100000;
         return res1;
     }
 };
