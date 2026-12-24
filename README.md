@@ -340,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0556-next-greater-element-iii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0556-next-greater-element-iii) |
@@ -589,4 +590,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
