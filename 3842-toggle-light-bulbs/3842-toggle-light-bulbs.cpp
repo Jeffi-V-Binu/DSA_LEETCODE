@@ -1,19 +1,18 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        unordered_map<int , int> ourmap;
+        int arr[101];
         int n = bulbs.size();
-        vector<int> result;
+        for(int i = 0 ; i < 101 ; ++i){
+            arr[i] = -1;
+        }
+        vector<int> res;
         for(int i = 0 ; i < n ; ++i){
-            if(ourmap.find(bulbs[i]) == ourmap.end()){
-                ourmap[bulbs[i]] = 1;
-            }
-            else ourmap[bulbs[i]] *= -1;
+            arr[bulbs[i]] *= -1;
         }
-        for(auto& [key , value] : ourmap){
-            if(value == 1) result.push_back(key); 
+        for(int i = 0 ; i < 101 ; ++i){
+            if(arr[i] == 1) res.push_back(i);
         }
-        sort(result.begin() , result.end());
-        return result;
+        return res;
     }
 };
