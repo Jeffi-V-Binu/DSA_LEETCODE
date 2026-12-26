@@ -2,17 +2,14 @@ class Solution {
 public:
     int maxProfit(vector<int>& prices, int fee) {
         int n = prices.size();
-        vector<vector<int>> dp(n , vector<int>(2, 0));
-        dp[0][0] = 0;
-        dp[0][1] = -prices[0];
-        for(int i = 1 ; i < n ; ++i){
-            int sell = dp[i - 1][1] + prices[i] - fee;
-            int skip = dp[i - 1][0];
-            dp[i][0] = max(sell , skip);
-            int buy = dp[i - 1][0] - prices[i] ;
-            skip = dp[i - 1][1];
-            dp[i][1] = max(buy , skip);
+        int val1 = 0;
+        int val2 = -prices[0];
+        for(int i =  1; i < n ; ++i){
+            int p = prices[i];
+            int sell = max((val2 + p - fee) , val1);
+            val2 = max((val1 - p) , val2);
+            val1 = sell;
         }
-        return dp[n - 1][0];
+        return val1;
     }
 };
