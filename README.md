@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0135-candy](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0135-candy) |
+| [0149-max-points-on-a-line](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0149-max-points-on-a-line) |
 | [0152-maximum-product-subarray](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0146-lru-cache) |
+| [0149-max-points-on-a-line](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0149-max-points-on-a-line) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0229-majority-element-ii) |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0062-unique-paths) |
+| [0149-max-points-on-a-line](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0149-max-points-on-a-line) |
 | [0263-ugly-number](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0313-super-ugly-number) |
@@ -593,10 +596,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0149-max-points-on-a-line) |
 | [1201-ugly-number-iii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0149-max-points-on-a-line) |
 | [1201-ugly-number-iii](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
@@ -606,4 +611,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0319-bulb-switcher) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/Jeffi-V-Binu/DSA_LEETCODE/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
