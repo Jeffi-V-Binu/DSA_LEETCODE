@@ -4,14 +4,13 @@ public:
         int n = lights.size();
         int count = 0;
         int res = 0;
+        int val = 0;
         vector<int> lig(n + 1, 0);
         for(int i = 0 ; i < n ; ++i){
-            int val = lights[i];
+            val = lights[i];
             if( val != 0){
-                int l = max(0 ,(i - val));
-                int r = min((n) , (i + val + 1));
-                lig[l] += 1;
-                lig[r] -= 1;
+                lig[max(0 ,(i - val))]++;
+                lig[min((n) , (i + val + 1))]--;
             }
         }
         int curr = 0;
