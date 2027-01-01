@@ -28,7 +28,6 @@ public:
             }
         }
         for(int i = 0 ; i < n ; ++i){
-            sort(lsum[i].begin() , lsum[i].end());
             sort(rsum[i].begin() , rsum[i].end());
         }
         int mind = INT_MAX;
